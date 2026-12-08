@@ -15,15 +15,15 @@
   "message_interval_seconds": 6,
   "no_repeat_window": 4,
   "messages": [
-    "On prépare les cookies...",
-    "On cherche des diamants...",
-    "Un creeper vient de passer, il a l'air sympa.",
-    "Patience, Rome ne s'est pas construite en un jour.",
-    "On dit bonjour à Steve...",
-    "Ne regarde pas derrière toi.",
-    "Chargement de la bonne humeur...",
-    "Un mod est en train de se faire des amis."
+    "Envois de tout les malheurs à Aude.",
+    "Invention des squelettes fantômes pour donner un argument à Esteban.",
+    "Mise en place de spawners à creepers juste à côté des coffres.",
+    "Appel vers la PETA envoyé pour dénoncer Luka.",
+    "Tentative de Hack du compte d'Esteban pour le forcer à porter un skin...",
+    "Ah au fait faudra probablement refaire vos réglages !",
+    "Vous avez vu mon Mimi ? Il est beau hein ?",
+    "Si vous avez un p'tit million à dépanner pour soutenir le projet......."
   ],
-  "done_message": "C'est bon, c'est fini ! Ouvre le launcher Minecraft et lance le profil.",
+  "done_message": "C'est bon, c'est fini ! Ouvre le launcher Minecraft et lance le profil "SuperServeurLuka"",
   "idle_message": "Prêt."
 }

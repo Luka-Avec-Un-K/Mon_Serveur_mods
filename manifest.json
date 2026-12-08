@@ -1,10 +1,15 @@
 {
-  "version": 3,
+  "version": 4,
   "mods": [
     {
       "name": "better_deco-neoforge-26.3-2.0.6.jar",
       "sha256": "a00301e57e917448f07cc6e41121602ea216ded90c03e2248f2352637640c8ab",
       "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/better_deco-neoforge-26.3-2.0.6.jar"
+    },
+    {
+      "name": "craftcorelib-neoforge-26.3-1.1.1.jar",
+      "sha256": "4c367c40c46a648c35768d3fd4fa4e6577623145be3181b0189d086cf4970d75",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/craftcorelib-neoforge-26.3-1.1.1.jar"
     },
     {
       "name": "jei-26.3-neoforge-31.14.0.72.jar",

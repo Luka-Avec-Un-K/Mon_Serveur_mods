@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "mods": [
     {
       "name": "addonslib-neoforge-26.3-1.0.jar",
@@ -147,9 +147,9 @@
       "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/jamlib-neoforge-2.3.3-26.3.x.jar"
     },
     {
-      "name": "jei-26.3-neoforge-31.14.0.72.jar",
-      "sha256": "e57c6136045fc6442a1925fb3bc3cc504dee86d660dc909aed6d9112140c37a7",
-      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/jei-26.3-neoforge-31.14.0.72.jar"
+      "name": "jei-26.3-neoforge-31.25.0.136.jar",
+      "sha256": "5f9044dfe9be8496857075a505efb8dc8393dc73ba86917aa39db598d4ce12e0",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/jei-26.3-neoforge-31.25.0.136.jar"
     },
     {
       "name": "justzoom_neoforge_3.1.0_MC_26.3.jar",

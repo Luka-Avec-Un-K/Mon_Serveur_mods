@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "mods": [
     {
       "name": "addonslib-neoforge-26.3-1.0.jar",
@@ -125,11 +125,6 @@
       "name": "inventorytotem-26.3.0-3.6.jar",
       "sha256": "65855b3cb2c2eac1c84ffb543f9ed1ce167b9914757a469d08db596214b2f14f",
       "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/inventorytotem-26.3.0-3.6.jar"
-    },
-    {
-      "name": "iris-neoforge-1.12.3-mc26.3.jar",
-      "sha256": "368430e3870eea6e6a19c33bf369dc00519364cd40abed9ef342a1e278891abf",
-      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/iris-neoforge-1.12.3-mc26.3.jar"
     },
     {
       "name": "ironchest-26.3-neoforge-16.9.3.jar",
@@ -280,11 +275,6 @@
       "name": "skinrestorer-2.11.1+26.3-neoforge.jar",
       "sha256": "d92d116d8e93f9fe07c75164231b4547e1d60a383db3a2d4b71c2c79eb69f8cd",
       "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/skinrestorer-2.11.1+26.3-neoforge.jar"
-    },
-    {
-      "name": "sodium-neoforge-0.9.2+mc26.3.jar",
-      "sha256": "5514d68728f7d332da26a0809acf633fd2f9bbfe956891c85d3194dcb2aaf590",
-      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/sodium-neoforge-0.9.2+mc26.3.jar"
     },
     {
       "name": "sound-physics-remastered-neoforge-1.5.4+26.3.jar",

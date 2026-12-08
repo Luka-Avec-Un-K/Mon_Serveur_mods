@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "mods": [
     {
       "name": "addonslib-neoforge-26.3-1.0.jar",
@@ -122,9 +122,9 @@
       "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/inventorytotem-26.3.0-3.6.jar"
     },
     {
-      "name": "iris-neoforge-1.12.3-mc26.3 (1).jar",
+      "name": "iris-neoforge-1.12.3-mc26.3.1.jar",
       "sha256": "368430e3870eea6e6a19c33bf369dc00519364cd40abed9ef342a1e278891abf",
-      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/iris-neoforge-1.12.3-mc26.3%20(1).jar"
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/iris-neoforge-1.12.3-mc26.3.1.jar"
     },
     {
       "name": "ironchest-26.3-neoforge-16.9.3.jar",

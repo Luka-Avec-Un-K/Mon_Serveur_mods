@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "mods": [
     {
       "name": "addonslib-neoforge-26.3-1.0.jar",
@@ -165,16 +165,6 @@
       "name": "libIPN-neoforge-26.3-6.9.0.jar",
       "sha256": "49bd1a8f96720c9bc21b0db67047657d9f57667dbf20d09a7466a0349b51a99c",
       "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/libIPN-neoforge-26.3-6.9.0.jar"
-    },
-    {
-      "name": "mavapi-neoforge-2.4.0+26.3.jar",
-      "sha256": "706903c42b7a61d06423f9eaebeb037adf2b5637554626f6c80d6f7dfdec386d",
-      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mavapi-neoforge-2.4.0+26.3.jar"
-    },
-    {
-      "name": "mavm-neoforge-2.2.0+26.3.jar",
-      "sha256": "8899dd49e9b72077585a63ebf1b8cce2632acc2dc7da6486f0b17029ab728110",
-      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mavm-neoforge-2.2.0+26.3.jar"
     },
     {
       "name": "mcw-bridges-3.1.2-mc26.3neoforge.jar",

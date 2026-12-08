@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "mods": [
     {
       "name": "addonslib-neoforge-26.3-1.0.jar",
@@ -120,11 +120,6 @@
       "name": "infinitetrading-26.3.0-6.0.jar",
       "sha256": "0e568b899a4f846a134f199586e3d9fd42c43f373f3bd318806610b74b0df62a",
       "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/infinitetrading-26.3.0-6.0.jar"
-    },
-    {
-      "name": "InventoryProfilesNext-neoforge-26.3-2.3.8.jar",
-      "sha256": "5412a1b09a7749995bada42d39182c56713a870f928fa339cff113a05fa908de",
-      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/InventoryProfilesNext-neoforge-26.3-2.3.8.jar"
     },
     {
       "name": "inventorytotem-26.3.0-3.6.jar",

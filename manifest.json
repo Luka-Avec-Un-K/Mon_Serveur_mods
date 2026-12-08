@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "mods": [
     {
       "name": "addonslib-neoforge-26.3-1.0.jar",
@@ -77,11 +77,6 @@
       "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/cristellib-neoforge-26.3-3.1.13.jar"
     },
     {
-      "name": "DistantHorizons-3.4.0-26.3-fabric-neoforge.jar",
-      "sha256": "7da6d9e7c1847bac113d9cf3fb94abbc1957fee03f8b26b74a50f6667be64462",
-      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/DistantHorizons-3.4.0-26.3-fabric-neoforge.jar"
-    },
-    {
       "name": "entity_texture_features-7.2.8-26.3-neoforge.jar",
       "sha256": "ec3a7a68aa2b3c066e00651eedceb6edc3beedc4ffdcf2c6397a86070dce6008",
       "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/entity_texture_features-7.2.8-26.3-neoforge.jar"
@@ -125,6 +120,11 @@
       "name": "inventorytotem-26.3.0-3.6.jar",
       "sha256": "65855b3cb2c2eac1c84ffb543f9ed1ce167b9914757a469d08db596214b2f14f",
       "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/inventorytotem-26.3.0-3.6.jar"
+    },
+    {
+      "name": "iris-neoforge-1.12.3-mc26.3 (1).jar",
+      "sha256": "368430e3870eea6e6a19c33bf369dc00519364cd40abed9ef342a1e278891abf",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/iris-neoforge-1.12.3-mc26.3%20(1).jar"
     },
     {
       "name": "ironchest-26.3-neoforge-16.9.3.jar",
@@ -275,6 +275,11 @@
       "name": "skinrestorer-2.11.1+26.3-neoforge.jar",
       "sha256": "d92d116d8e93f9fe07c75164231b4547e1d60a383db3a2d4b71c2c79eb69f8cd",
       "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/skinrestorer-2.11.1+26.3-neoforge.jar"
+    },
+    {
+      "name": "sodium-neoforge-0.9.4-mc26.3.jar",
+      "sha256": "9410909a8010ce250005bfb671ea89e623e3553c64a2f47785aabc26d1aaf916",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/sodium-neoforge-0.9.4-mc26.3.jar"
     },
     {
       "name": "sound-physics-remastered-neoforge-1.5.4+26.3.jar",

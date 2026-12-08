@@ -1,10 +1,45 @@
 {
-  "version": 4,
+  "version": 5,
   "mods": [
+    {
+      "name": "addonslib-neoforge-26.3-1.0.jar",
+      "sha256": "02ef81fb05f4f1f99d35661abfc71b3f623ef47321bc25411ebd0b0679b03e25",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/addonslib-neoforge-26.3-1.0.jar"
+    },
+    {
+      "name": "appleskin-neoforge-mc26.3-3.0.10.jar",
+      "sha256": "1b12ae7b7f129821957c33c6efee0ff1da25af1c4ed8b1f1fa112f41244928e7",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/appleskin-neoforge-mc26.3-3.0.10.jar"
+    },
+    {
+      "name": "balm-neoforge-26.3-26.3.0.4.jar",
+      "sha256": "25ddb7c650746380bd7f76eb6b04afe9e144d4d7c0f7e53756e2874c25daf5b0",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/balm-neoforge-26.3-26.3.0.4.jar"
+    },
     {
       "name": "better_deco-neoforge-26.3-2.0.6.jar",
       "sha256": "a00301e57e917448f07cc6e41121602ea216ded90c03e2248f2352637640c8ab",
       "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/better_deco-neoforge-26.3-2.0.6.jar"
+    },
+    {
+      "name": "BetterF3-20.0.0-NeoForge-26.3.jar",
+      "sha256": "d5965c21bb69395342305de917adb29ffb76940da2c6a48c308ece401a3f31af",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/BetterF3-20.0.0-NeoForge-26.3.jar"
+    },
+    {
+      "name": "BiomesOPlenty-neoforge-26.3-26.3.0.0.7.jar",
+      "sha256": "28da5e184f826b8ef288851ea288f02daa02b4d6d43c6bf2426826efe72088ac",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/BiomesOPlenty-neoforge-26.3-26.3.0.0.7.jar"
+    },
+    {
+      "name": "chat_heads-1.3.3-neoforge-26.3.jar",
+      "sha256": "46dc8878de90fc230f0c20cefa71482a82e58f067666b0c5f388a5e1350eeaf5",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/chat_heads-1.3.3-neoforge-26.3.jar"
+    },
+    {
+      "name": "cloth-config-neoforge-26.3.161.jar",
+      "sha256": "686949ecc2fb5b7f55d56e26f249195bc5c877b00cf373bb113f0bb503554888",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/cloth-config-neoforge-26.3.161.jar"
     },
     {
       "name": "craftcorelib-neoforge-26.3-1.1.1.jar",
@@ -12,9 +47,204 @@
       "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/craftcorelib-neoforge-26.3-1.1.1.jar"
     },
     {
+      "name": "cristellib-neoforge-26.3-3.1.13.jar",
+      "sha256": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/cristellib-neoforge-26.3-3.1.13.jar"
+    },
+    {
+      "name": "entity_texture_features-7.2.8-26.3-neoforge.jar",
+      "sha256": "ec3a7a68aa2b3c066e00651eedceb6edc3beedc4ffdcf2c6397a86070dce6008",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/entity_texture_features-7.2.8-26.3-neoforge.jar"
+    },
+    {
+      "name": "entityculling-neoforge-1.12.2-mc26.3.jar",
+      "sha256": "ac77eb0c483365409a76ba8e880755579414903794e48f171d6ec0473b4d1225",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/entityculling-neoforge-1.12.2-mc26.3.jar"
+    },
+    {
+      "name": "ferritecore-9.0.0-neoforge.jar",
+      "sha256": "a3292dadb1caf7ad220d3a4b68abff2ad58592ddd372160f9cf66c57d159b539",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/ferritecore-9.0.0-neoforge.jar"
+    },
+    {
+      "name": "GlitchCore-neoforge-26.3-26.3.0.0.5.jar",
+      "sha256": "a0459020efb2df6da15a6c86a8dd6b9a5e0f86ca7abd29f2b69bad07a14e09b5",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/GlitchCore-neoforge-26.3-26.3.0.0.5.jar"
+    },
+    {
+      "name": "ImmediatelyFast-NeoForge-1.17.1+26.3.jar",
+      "sha256": "447a22be8b4610d8c2fe35c5a3ea3f445a2cb7151650dd9fec1149ebe8e8bf67",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/ImmediatelyFast-NeoForge-1.17.1+26.3.jar"
+    },
+    {
+      "name": "immersive_armors-1.8.3+26.3-neoforge.jar",
+      "sha256": "8dd38cc13ae4278150dd2063aea714d543b72af44cd4f9cce6a5773134098b8b",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/immersive_armors-1.8.3+26.3-neoforge.jar"
+    },
+    {
+      "name": "iris-neoforge-1.11.7+mc26.3.jar",
+      "sha256": "2260506334a17ac566ea30169ab491201208f55c1c7212bb987bc0c7c59a8d93",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/iris-neoforge-1.11.7+mc26.3.jar"
+    },
+    {
+      "name": "ironchest-26.3-neoforge-16.9.3.jar",
+      "sha256": "1ebe9c224cb3a1a1d92d2ba9d6c234ef66bfb4fe4f7e9947a04956efd3435708",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/ironchest-26.3-neoforge-16.9.3.jar"
+    },
+    {
       "name": "jei-26.3-neoforge-31.14.0.72.jar",
       "sha256": "e57c6136045fc6442a1925fb3bc3cc504dee86d660dc909aed6d9112140c37a7",
       "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/jei-26.3-neoforge-31.14.0.72.jar"
+    },
+    {
+      "name": "justzoom_neoforge_3.1.0_MC_26.3.jar",
+      "sha256": "221eae5dc33a61f01a7620c670d06f02f449749516bde82f402ad54cd1b8bd6c",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/justzoom_neoforge_3.1.0_MC_26.3.jar"
+    },
+    {
+      "name": "konkrete_neoforge_1.11.1_MC_26.3.jar",
+      "sha256": "c7abc60f164787dad627047cd1e6448a04f461c5956693106c501182b080c52d",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/konkrete_neoforge_1.11.1_MC_26.3.jar"
+    },
+    {
+      "name": "lambdynamiclights-4.13.0+26.3.jar",
+      "sha256": "b7550288423affed86370acd80d064876d7e256f5489461b7ff7941627552ab2",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/lambdynamiclights-4.13.0+26.3.jar"
+    },
+    {
+      "name": "mcw-bridges-3.1.2-mc26.3neoforge.jar",
+      "sha256": "fd3e278e3d45b9af55e9c1816fc6256b750d453468bfcd2ee3bf270a8b940749",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mcw-bridges-3.1.2-mc26.3neoforge.jar"
+    },
+    {
+      "name": "mcw-doors-1.1.5-mc26.3neoforge.jar",
+      "sha256": "0ceb84d6dddfada6a32be7a754d6f10c5d5f22776a44e5a4ab47268ca06c264e",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mcw-doors-1.1.5-mc26.3neoforge.jar"
+    },
+    {
+      "name": "mcw-fences-1.2.1-mc26.3neoforge.jar",
+      "sha256": "23e94693d0d3cfa6feada58013706cfbe0d275652a9c564b68360618e1dcdf7b",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mcw-fences-1.2.1-mc26.3neoforge.jar"
+    },
+    {
+      "name": "mcw-furniture-3.4.2-mc26.3neoforge.jar",
+      "sha256": "bce031ec39b9148054f1f0cb457ff1b4a9c1d4920b1d4f0327bc21be81d152e2",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mcw-furniture-3.4.2-mc26.3neoforge.jar"
+    },
+    {
+      "name": "mcw-holidays-1.1.3-mc26.3neoforge.jar",
+      "sha256": "219fe58f07178d4d56fa76a6aa39a5d168ebb624b7e5c4b5f1c7e679a7fa34f8",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mcw-holidays-1.1.3-mc26.3neoforge.jar"
+    },
+    {
+      "name": "mcw-lights-1.1.5-mc26.3neoforge.jar",
+      "sha256": "8abea1b811296991166011c19fb61d085a96c3619846cce73990ee9145c8f870",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mcw-lights-1.1.5-mc26.3neoforge.jar"
+    },
+    {
+      "name": "mcw-paintings-1.1.0-mc26.3neoforge.jar",
+      "sha256": "560e27f7bdc6036e34c8a238e569d8e652d4be34d18b1d96077364fd417ed7af",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mcw-paintings-1.1.0-mc26.3neoforge.jar"
+    },
+    {
+      "name": "mcw-paths-1.1.1-mc26.3neoforge.jar",
+      "sha256": "b35760d4019ecc0bc3a9329a570cd8a65b86ce7c5a8371c3a6fa2486ac873d45",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mcw-paths-1.1.1-mc26.3neoforge.jar"
+    },
+    {
+      "name": "mcw-roofs-2.3.3-mc26.3neoforge.jar",
+      "sha256": "4795e0f0265719751996f7ec5bfeba5a506138e825875929cc91863cd650c5de",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mcw-roofs-2.3.3-mc26.3neoforge.jar"
+    },
+    {
+      "name": "mcw-stairs-1.0.2-mc26.3neoforge.jar",
+      "sha256": "62d42cb625952b06e6a28674aa74bab1bce7a65eb3faa3b2d6466cf8afd30f44",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mcw-stairs-1.0.2-mc26.3neoforge.jar"
+    },
+    {
+      "name": "mcw-trapdoors-1.1.5-mc26.3neoforge.jar",
+      "sha256": "1195e9643ec1df8cef91d35c1f81b2034f003ddc39f9729acce4a59590c64971",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mcw-trapdoors-1.1.5-mc26.3neoforge.jar"
+    },
+    {
+      "name": "mcw-windows-2.4.3-mc26.3neoforge.jar",
+      "sha256": "8410a35045a358170d7a11c859e50e1402b8ee41d0523f1c1e21daa8f352f922",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mcw-windows-2.4.3-mc26.3neoforge.jar"
+    },
+    {
+      "name": "mcwbiomesoplenty-neoforge-26.3-1.6.jar",
+      "sha256": "e5cf9274c0e180a7372eb90aa04073b7899d92af19b989d29607a0d665934eff",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mcwbiomesoplenty-neoforge-26.3-1.6.jar"
+    },
+    {
+      "name": "mezz_config-26.3-neoforge-0.7.1-standalone.jar",
+      "sha256": "d4bd20b9424859bd11f4e7c3f6a46a5060b104ae732fdb2f6b2492ace0fbecc4",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/mezz_config-26.3-neoforge-0.7.1-standalone.jar"
+    },
+    {
+      "name": "NaturesCompass-26.3-3.3.1-neoforge.jar",
+      "sha256": "1cc349a87e6dce2e370817a295274aad2b9fbf8ec6dba34f24bd587665aae3d5",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/NaturesCompass-26.3-3.3.1-neoforge.jar"
+    },
+    {
+      "name": "repurposed_structures-7.8.5+26.3-neoforge.jar",
+      "sha256": "ff8e1cdfe4effe40f1611af8e229216b7fb3fec4aa04a79d1e1894b495ac6a33",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/repurposed_structures-7.8.5+26.3-neoforge.jar"
+    },
+    {
+      "name": "shogi-neoforge-26.3-26.3.0.3.jar",
+      "sha256": "840231483f126d9f4cd090486d5308ff621590390c1a188eab019a758c669dcf",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/shogi-neoforge-26.3-26.3.0.3.jar"
+    },
+    {
+      "name": "skinlayers3d-neoforge-1.11.4-mc26.3.jar",
+      "sha256": "c4e9cad7c759c024bc9a33d1c3c3ff953a0bb48a5f055b089a4284203242050d",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/skinlayers3d-neoforge-1.11.4-mc26.3.jar"
+    },
+    {
+      "name": "skinrestorer-2.11.1+26.3-neoforge.jar",
+      "sha256": "d92d116d8e93f9fe07c75164231b4547e1d60a383db3a2d4b71c2c79eb69f8cd",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/skinrestorer-2.11.1+26.3-neoforge.jar"
+    },
+    {
+      "name": "sodium-neoforge-0.9.3-beta.1+mc26.3.jar",
+      "sha256": "2d6dc7b223f93ce5c5fcedbddacdeb175c1e65484a5bc115e954465aebc8291f",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/sodium-neoforge-0.9.3-beta.1+mc26.3.jar"
+    },
+    {
+      "name": "sound-physics-remastered-neoforge-1.5.4+26.3.jar",
+      "sha256": "6129836f5bceba0c086f62016211996625294caa0f3fd90eb1e2b9a39fb6056e",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/sound-physics-remastered-neoforge-1.5.4+26.3.jar"
+    },
+    {
+      "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/t_and_t-fabric-neoforge-1.13.13.jar"
+    },
+    {
+      "name": "TerraBlender-neoforge-26.3-26.3.0.0.9.jar",
+      "sha256": "c6ad9bcc08fa40c1097d026d25e5f851bbb70d9d87ab201f7426514c741e0190",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/TerraBlender-neoforge-26.3-26.3.0.0.9.jar"
+    },
+    {
+      "name": "travelersbackpack-neoforge-26.3-11.4.7.jar",
+      "sha256": "299587e67596af1e6b6ab262a4d461a31a2200e223fd2cdbcf70fe3f88289d9b",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/travelersbackpack-neoforge-26.3-11.4.7.jar"
+    },
+    {
+      "name": "waystones-neoforge-26.3-26.3.0.4.jar",
+      "sha256": "a5df3262d4e0849c1df27ce407c6bccc7b4bd13f6dc1dc6e29d89422f15620ab",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/waystones-neoforge-26.3-26.3.0.4.jar"
+    },
+    {
+      "name": "xaerominimap-neoforge-26.3-26.6.2.jar",
+      "sha256": "6d6d41941df8aec26381cd628742aa15e823b18775e4c56683314597b68ff873",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/xaerominimap-neoforge-26.3-26.6.2.jar"
+    },
+    {
+      "name": "xaeroworldmap-neoforge-26.3-1.47.2.jar",
+      "sha256": "be31853f93bc143e7096a6070a7ff8e49ae339479b2383051f47940581814ba4",
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/xaeroworldmap-neoforge-26.3-1.47.2.jar"
     }
   ]
 }

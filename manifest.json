@@ -1,15 +1,15 @@
 {
-  "version": 1,
+  "version": 3,
   "mods": [
     {
       "name": "better_deco-neoforge-26.3-2.0.6.jar",
       "sha256": "a00301e57e917448f07cc6e41121602ea216ded90c03e2248f2352637640c8ab",
-      "url": "https://exemple.com/mods/better_deco-neoforge-26.3-2.0.6.jar"
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/better_deco-neoforge-26.3-2.0.6.jar"
     },
     {
       "name": "jei-26.3-neoforge-31.14.0.72.jar",
       "sha256": "e57c6136045fc6442a1925fb3bc3cc504dee86d660dc909aed6d9112140c37a7",
-      "url": "https://exemple.com/mods/jei-26.3-neoforge-31.14.0.72.jar"
+      "url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/mods/jei-26.3-neoforge-31.14.0.72.jar"
     }
   ]
 }

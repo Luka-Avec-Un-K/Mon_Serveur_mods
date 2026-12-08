@@ -1,0 +1,29 @@
+{
+  "title": "SuperServeurDeLuka",
+  "window_width": 960,
+  "window_height": 540,
+  "details_height": 220,
+  "background_url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/assets/background.png",
+  "background_version": 1,
+  "music_url": "https://github.com/Luka-Avec-Un-K/Mon_Serveur_mods/releases/download/assets/music.mp3",
+  "music_version": 1,
+  "music_volume": 1.0,
+  "music_enabled": true,
+  "bars_color": "#000000",
+  "panel_color": "#1b1b1b",
+  "text_color": "#ffffff",
+  "message_interval_seconds": 6,
+  "no_repeat_window": 4,
+  "messages": [
+    "On prépare les cookies...",
+    "On cherche des diamants...",
+    "Un creeper vient de passer, il a l'air sympa.",
+    "Patience, Rome ne s'est pas construite en un jour.",
+    "On dit bonjour à Steve...",
+    "Ne regarde pas derrière toi.",
+    "Chargement de la bonne humeur...",
+    "Un mod est en train de se faire des amis."
+  ],
+  "done_message": "C'est bon, c'est fini ! Ouvre le launcher Minecraft et lance le profil.",
+  "idle_message": "Prêt."
+}
